@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "month": "2026-08",
+  "collectedThrough": "2026-08-22",
+  "sources": [
+    "wechat",
+    "alipay",
+    "ccb",
+    "cmb",
+    "douyin",
+    "xianyu",
+    "meituan_waimai"
+  ],
+  "summary": {
+    "sourceRecordCount": 9,
+    "uniqueRecordCount": 6,
+    "uniqueInflowCents": 1241167,
+    "uniqueOutflowCents": 463980,
+    "duplicateCents": 9170,
+    "pendingOutflowCents": 417404
+  },
+  "transactions": [
+    {
+      "externalId": "sample:2026-08:cmb:income:salary",
+      "occurredAt": "2026-08-05 09:18",
+      "type": "income",
+      "direction": "in",
+      "category": "工资",
+      "amountCents": 1234567,
+      "source": "cmb",
+      "note": "示例工资入账",
+      "dataQuality": "confirmed"
+    },
+    {
+      "externalId": "sample:2026-08:wechat:expense:lunch",
+      "occurredAt": "2026-08-08 12:34",
+      "type": "expense",
+      "direction": "out",
+      "category": "餐饮",
+      "amountCents": 3280,
+      "source": "wechat",
+      "note": "美团外卖补充：示例午餐",
+      "dataQuality": "confirmed"
+    },
+    {
+      "externalId": "sample:2026-08:alipay:expense:transport",
+      "occurredAt": "2026-08-10 18:12",
+      "type": "expense",
+      "direction": "out",
+      "category": "交通",
+      "amountCents": 5890,
+      "source": "alipay",
+      "note": "示例出行费用",
+      "dataQuality": "confirmed"
+    },
+    {
+      "externalId": "sample:2026-08:ccb:debt:mortgage",
+      "occurredAt": "2026-08-15",
+      "type": "debt_payment",
+      "direction": "out",
+      "category": "房贷",
+      "amountCents": 417404,
+      "source": "ccb",
+      "note": "示例房贷实际扣款",
+      "dataQuality": "confirmed"
+    },
+    {
+      "externalId": "sample:2026-08:cmb:debt:car",
+      "occurredAt": "2026-08-18",
+      "type": "debt_payment",
+      "direction": "out",
+      "category": "车贷",
+      "amountCents": 37406,
+      "source": "cmb",
+      "note": "示例车贷实际扣款",
+      "dataQuality": "confirmed"
+    },
+    {
+      "externalId": "sample:2026-08:wechat:refund:order",
+      "occurredAt": "2026-08-20 14:06",
+      "type": "refund",
+      "direction": "in",
+      "category": "退款",
+      "amountCents": 6600,
+      "source": "wechat",
+      "note": "示例订单退款",
+      "dataQuality": "confirmed"
+    }
+  ],
+  "duplicates": [
+    {
+      "externalId": "sample:2026-08:cmb:mirror:transport",
+      "occurredAt": "2026-08-10",
+      "source": "cmb",
+      "amountCents": 5890,
+      "note": "与支付宝交通支出相同"
+    },
+    {
+      "externalId": "sample:2026-08:ccb:mirror:lunch",
+      "occurredAt": "2026-08-08",
+      "source": "ccb",
+      "amountCents": 3280,
+      "note": "与微信餐饮支出相同"
+    }
+  ],
+  "pending": [
+    {
+      "externalId": "sample:2026-08:ccb:pending:next-mortgage",
+      "occurredAt": "2026-08-28",
+      "source": "ccb",
+      "amountCents": 417404,
+      "note": "示例待扣房贷，不计入本月实际流出"
+    }
+  ],
+  "excluded": []
+}
